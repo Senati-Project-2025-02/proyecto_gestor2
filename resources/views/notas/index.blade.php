@@ -87,7 +87,7 @@
             </tr>
           @endforeach
         </tbody>
-      </table>
+      </table>git init
     </div>
 
     <!-- Pie -->
